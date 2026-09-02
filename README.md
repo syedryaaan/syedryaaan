@@ -1,6 +1,10 @@
 # SYED-RAYYAN
 <div align="center">
-  <h1>Hi 👋, I'm Syed Rayyan</h1>
+  <!-- Animated Typing Banner -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=2500&pause=1000&color=007ACC&center=true&vCenter=true&width=500&lines=Hi+Folks!+%F0%9F%91%8B;I'm+Syed+Rayyan;" alt="Animated Hi Folks Header" />
+  </a>
+
   <h3>Computer Science & Engineering Student | Full-Stack Developer & Competitive Programmer</h3>
 
   <p>
