@@ -1,68 +1,215 @@
-# SYED-RAYYAN
+  <div align="center">
+
+<a href="https://github.com/syedryaaan">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:2563EB&height=230&section=header&text=Syed%20Rayyan&fontSize=54&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Computer%20Science%20%7C%20Full-Stack%20Development%20%7C%20Competitive%20Programming&descAlignY=58&descSize=15" width="100%" alt="Syed Rayyan header"/>
+</a>
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&height=48&lines=Building+useful+software%2C+one+commit+at+a+time;Full-Stack+Development+%7C+Problem+Solving;Learning%2C+building%2C+and+contributing+to+open+source" alt="Typing animation"/>
+</a>
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=syedryaaan&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/syedryaaan?style=for-the-badge&logo=github&color=0F172A&label=Followers" alt="Followers"/>
+</p>
+
+</div>
+
+---
+
+## `whoami` — About Me
+
+```yaml
+name: Syed Rayyan
+education: B.Tech - Computer Science & Engineering
+institute: Mirai School of Technology
+role: Computer Science Student | Developer
+focus:
+  - Full-Stack Development
+  - Data Structures & Algorithms
+  - Competitive Programming
+  - Open Source Contributions
+languages:
+  - C++
+  - Python
+  - JavaScript
+  - SQL
+goal: Software Engineering Internship
+```
+
+I'm a Computer Science student interested in building practical software, understanding how systems work, and solving problems through code.
+
+My work spans web applications, REST APIs, data analysis, and open-source contributions. I enjoy taking problems from investigation to implementation, testing, and documentation.
+
+- Building web applications and backend services.
+- Practising data structures, algorithms, and problem solving.
+- Exploring data processing and visualization with Python.
+- Contributing fixes, tests, and documentation to open-source projects.
+
+## Tech Stack
+
 <div align="center">
 
-  <!-- ANIMATED TYPING BANNER -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2000&pause=1000&color=00F2FE&center=true&vCenter=true&width=700&height=50&lines=%3E_INITIALIZING_SYED_RAYYAN_OS...;FULL-STACK_DEVELOPER_%E2%9A%A1;COMPETITIVE_PROGRAMMER_%F0%9F%A7%A0;BUILDING_SCALABLE_WEB_SYSTEMS_%F0%9F%9A%80" alt="Cyberpunk Typing Header" />
+### Languages
+
+<img src="https://skillicons.dev/icons?i=cpp,python,javascript,html,css" alt="Programming languages"/>
+
+### Frameworks and Backend
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,mysql" alt="Frameworks and databases"/>
+
+### Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Development tools"/>
+
+</div>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Problem%20Solving-DSA-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Backend-REST%20APIs-0F766E?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Data-Pandas%20%7C%20NumPy-7C3AED?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Workflow-Git%20%7C%20GitHub-334155?style=flat-square"/>
+</p>
+
+## Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🌤️ Real-Time Weather App
+
+<a href="https://github.com/syedryaaan/weather">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=syedryaaan&repo=weather&theme=tokyonight&hide_border=true" width="100%" alt="Weather project card"/>
+</a>
+
+A JavaScript single-page application that retrieves weather information using the OpenWeatherMap API.
+
+**Technologies:** JavaScript, REST API, HTML, CSS.
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 Data Analysis & Visualization
+
+<a href="https://github.com/syedryaaan/data_science">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=syedryaaan&repo=data_science&theme=tokyonight&hide_border=true" width="100%" alt="Data science project card"/>
+</a>
+
+Data cleaning, exploratory analysis, statistical summaries, and visualization.
+
+**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧩 Web Development
+
+<a href="https://github.com/syedryaaan/web-dev">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=syedryaaan&repo=web-dev&theme=tokyonight&hide_border=true" width="100%" alt="Web development project card"/>
+</a>
+
+Web development projects using server-rendered pages and JavaScript.
+
+**Technologies:** EJS, JavaScript, Web Development.
+
+</td>
+<td width="50%" valign="top">
+
+### 🚀 Explore More
+
+<a href="https://github.com/syedryaaan?tab=repositories">
+<img src="https://img.shields.io/badge/Explore-All%20Repositories-2563EB?style=for-the-badge&logo=github" alt="Explore repositories"/>
+</a>
+
+Explore my repositories for experiments, coursework, problem-solving practice, and projects in progress.
+
+</td>
+</tr>
+</table>
+
+## Competitive Programming
+
+<div align="center">
+
+<a href="https://leetcode.com/u/SYEDRAYYAN_1122/">
+  <img src="https://img.shields.io/badge/LeetCode-SYEDRAYYAN__1122-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+</a>
+
+<a href="https://codeforces.com/profile/syedryaaan">
+  <img src="https://img.shields.io/badge/Codeforces-syedryaaan-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
+</a>
+
+</div>
+
+I use competitive programming to strengthen my understanding of algorithms, data structures, complexity analysis, and implementation under constraints.
+
+## GitHub Analytics
+
+<div align="center">
+
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=syedryaaan&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&theme=tokyonight" alt="GitHub statistics"/>
+
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=syedryaaan&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Most used programming languages"/>
+
+<br/>
+
+<img height="175" src="https://streak-stats.demolab.com?user=syedryaaan&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=syedryaaan&theme=tokyo-night&hide_border=true&area=true" width="98%" alt="GitHub contribution activity graph"/>
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=syedryaaan&theme=onedark&no-frame=true&no-bg=true&margin-w=8&row=1" width="98%" alt="GitHub profile trophies"/>
+
+</div>
+
+## Open Source Contributions
+
+I’m interested in contributing to projects where I can learn from maintainers, follow established engineering practices, and deliver useful improvements.
+
+Areas I enjoy working on:
+
+- Bug fixes and regression tests.
+- Accessibility and frontend improvements.
+- Documentation and developer experience.
+- Backend reliability and test coverage.
+
+Explore my contributions:
+
+<p align="center">
+  <a href="https://github.com/syedryaaan?tab=repositories">
+    <img src="https://img.shields.io/badge/My%20Repositories-Explore-2563EB?style=for-the-badge&logo=github"/>
   </a>
+  <a href="https://github.com/syedryaaan?tab=pullrequests">
+    <img src="https://img.shields.io/badge/Pull%20Requests-View-164E63?style=for-the-badge&logo=github"/>
+  </a>
+</p>
 
-
-
-  <h3>Computer Science & Engineering Student | Full-Stack Developer & Competitive Programmer</h3>
-
-  <p>
-    <a href="mailto:syedryaaan@gmail.com"><img src="https://img.shields.io/badge/Email-syedryaaan%40gmail.com-c14438?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-    <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-Syed_Rayyan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://leetcode.com"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-    <a href="https://codeforces.com"><img src="https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
-  </p>
-</div>
-
----
-
-### 👨‍💻 About Me
-
-- 🎓 **Education:** B.Tech in Computer Science & Engineering at **Mirai School of Technology**[cite: 3].
-- 💻 **Core Focus:** Building high-performance web applications, scalable RESTful APIs, and automated data processing pipelines[cite: 3].
-- 🧠 **Problem Solving:** Active competitive programmer optimizing time & space complexity in **C++** and **Python** across LeetCode, CodeChef, and Codeforces[cite: 3].
-- 🎯 **Goal:** Seeking a **Software Engineering / Full-Stack Developer Internship**[cite: 3].
-
----
-
-### 🛠️ Tech Stack & Core Competencies
-
-| Category | Technologies & Tools |
-| :--- | :--- |
-| **Languages** | ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
-| **Web & Frameworks** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white) ![REST API](https://img.shields.io/badge/REST_APIs-0055DA?style=flat-square&logo=fastapi&logoColor=white) |
-| **Libraries & Tools** | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) |
-| **Core CS Concepts** | `Data Structures & Algorithms (DSA)` • `Object-Oriented Programming (OOP)` • `DBMS` |
-
----
-
-### 🚀 Featured Projects
-
-#### 🌤️ **Real-Time Weather Web Application**
-> *Asynchronous single-page web application leveraging OpenWeatherMap APIs for real-time weather analytics[cite: 3].*
-- **Tech:** `JavaScript (ES6+)`, `REST API`, `HTML5`, `CSS Flexbox/Grid`, `Git`[cite: 3]
-- **Highlights:** Dynamic DOM manipulation, robust API rate-limit handling, sub-second render performance[cite: 3].
-
-#### 📊 **Exploratory Data Analysis & Visualization Pipeline**
-> *Automated data cleaning, statistical aggregation, and trend analysis pipeline for structured datasets[cite: 3].*
-- **Tech:** `Python`, `Pandas`, `NumPy`, `Matplotlib`, `Seaborn`, `Jupyter`[cite: 3]
-- **Highlights:** Optimized vectorization operations, automated missing-value resolution, interactive visualization dashboards[cite: 3].
-
----
-
-### 📊 GitHub Activity & Stats
+## Connect With Me
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=syedryaaan&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="Syed Rayyan GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=syedryaaan&layout=compact&theme=dark&hide_border=true" alt="Top Languages" width="48%" />
-</div>
 
----
+<a href="https://github.com/syedryaaan">
+<img src="https://img.shields.io/badge/GitHub-syedryaaan-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+</a>
 
-<div align="center">
-  <sub>Designed & Developed by Syed Rayyan</sub>
+<a href="https://leetcode.com/u/SYEDRAYYAN_1122/">
+<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+</a>
+
+<a href="https://codeforces.com/profile/syedryaaan">
+<img src="https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
+</a>
+
+<br/><br/>
+
+<i>Always learning. Always building. Always improving.</i>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:164E63,100:0F172A&height=110&section=footer" width="100%" alt=""/>
+
 </div>
