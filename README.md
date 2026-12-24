@@ -1,215 +1,186 @@
-  <div align="center">
+ <div align="center">
 
-<a href="https://github.com/syedryaaan">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:2563EB&height=230&section=header&text=Syed%20Rayyan&fontSize=54&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Computer%20Science%20%7C%20Full-Stack%20Development%20%7C%20Competitive%20Programming&descAlignY=58&descSize=15" width="100%" alt="Syed Rayyan header"/>
-</a>
+# SYED RAYYAN
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&height=48&lines=Building+useful+software%2C+one+commit+at+a+time;Full-Stack+Development+%7C+Problem+Solving;Learning%2C+building%2C+and+contributing+to+open+source" alt="Typing animation"/>
-</a>
+**Computer Science & Engineering · Software Development · Open Source**
+
+I build practical software, solve engineering problems, and contribute to projects used by other developers.
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=syedryaaan&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/syedryaaan?style=for-the-badge&logo=github&color=0F172A&label=Followers" alt="Followers"/>
+  <a href="https://www.syedrayyan.tech/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/syed-ryaaan-5bb313384/">LinkedIn</a> ·
+  <a href="https://github.com/syedryaaan">GitHub</a> ·
+  <a href="https://leetcode.com/u/SYEDRAYYAN_1122/">LeetCode</a> ·
+  <a href="https://www.codechef.com/users/syed_ryaaan">CodeChef</a> ·
+  <a href="https://codeforces.com/profile/syedryaaan">Codeforces</a>
 </p>
 
 </div>
 
 ---
 
-## `whoami` — About Me
+## About
 
-```yaml
-name: Syed Rayyan
-education: B.Tech - Computer Science & Engineering
-institute: Mirai School of Technology
-role: Computer Science Student | Developer
-focus:
-  - Full-Stack Development
-  - Data Structures & Algorithms
-  - Competitive Programming
-  - Open Source Contributions
-languages:
-  - C++
-  - Python
-  - JavaScript
-  - SQL
-goal: Software Engineering Internship
-```
+I'm a B.Tech Computer Science & Engineering student at **Mirai School of Technology**, interested in software engineering, backend systems, and problem solving.
 
-I'm a Computer Science student interested in building practical software, understanding how systems work, and solving problems through code.
+I enjoy working across the development cycle: understanding a problem, exploring an existing codebase, implementing a focused solution, writing regression tests, and incorporating review feedback.
 
-My work spans web applications, REST APIs, data analysis, and open-source contributions. I enjoy taking problems from investigation to implementation, testing, and documentation.
+**What I'm working on**
+- Building full-stack applications with JavaScript, React, Node.js, and Express.
+- Strengthening data structures, algorithms, and competitive programming in C++.
+- Contributing fixes, accessibility improvements, tests, and documentation to open-source projects.
+- Exploring Python for data analysis and automation.
 
-- Building web applications and backend services.
-- Practising data structures, algorithms, and problem solving.
-- Exploring data processing and visualization with Python.
-- Contributing fixes, tests, and documentation to open-source projects.
-
-## Tech Stack
+## Featured project
 
 <div align="center">
 
-### Languages
+### [MandiMitra AI — Your Voice-Powered Mandi Companion](https://github.com/syedryaaan/mitra)
 
-<img src="https://skillicons.dev/icons?i=cpp,python,javascript,html,css" alt="Programming languages"/>
+**Speak naturally. Understand clearly. Track every rupee.**
 
-### Frameworks and Backend
+A mobile-first, multilingual application designed to help small and marginal farmers in India record and understand mandi crop sales through natural voice conversations in **Hindi, Telugu, and English**.
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,mysql" alt="Frameworks and databases"/>
-
-### Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Development tools"/>
+<a href="https://github.com/syedryaaan/mitra">
+  <img src="https://img.shields.io/badge/Source%20Code-GitHub-181717?style=for-the-badge&logo=github" alt="MandiMitra source code"/>
+</a>
+<a href="https://mitra-weld.vercel.app/dashboard">
+  <img src="https://img.shields.io/badge/Live%20App-Open-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="MandiMitra live application"/>
+</a>
 
 </div>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Problem%20Solving-DSA-2563EB?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Backend-REST%20APIs-0F766E?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Data-Pandas%20%7C%20NumPy-7C3AED?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Workflow-Git%20%7C%20GitHub-334155?style=flat-square"/>
-</p>
+| Product area | What it does |
+|---|---|
+| Voice-first records | Guides a farmer through crop, quantity, selling price, deductions, and payment details. |
+| Multilingual interaction | Supports Hindi, Telugu, and English, including natural mixed-language input. |
+| Spoken confirmation | Reads transaction details aloud before the farmer confirms and saves them. |
+| Earnings dashboard | Summarises sales, deductions, net earnings, and pending payments with charts. |
+| Transaction history | Supports searching, filtering, editing, and printable receipts. |
+| Resilient data flow | Provides backend persistence with local fallbacks when configured services are unavailable. |
 
-## Featured Projects
+**Built with:** React · Vite · Tailwind CSS · Node.js · Express · MongoDB · Mongoose · Web Speech API · Recharts
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**Why this project matters:** MandiMitra aims to make transaction records easier to create and understand for farmers who may be more comfortable speaking than typing or navigating complex forms.
 
-### 🌤️ Real-Time Weather App
+---
 
-<a href="https://github.com/syedryaaan/weather">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=syedryaaan&repo=weather&theme=tokyonight&hide_border=true" width="100%" alt="Weather project card"/>
-</a>
+## Open-source contributions
 
-A JavaScript single-page application that retrieves weather information using the OpenWeatherMap API.
+I contribute to established codebases by working on concrete issues, following project conventions, adding regression coverage, and responding to maintainer reviews.
 
-**Technologies:** JavaScript, REST API, HTML, CSS.
+### Merged contributions
 
-</td>
-<td width="50%" valign="top">
+<details open>
+<summary><strong>Meshery</strong> · Accessibility, documentation, UI, and regression testing</summary>
 
-### 📊 Data Analysis & Visualization
+| Pull request | Contribution |
+|---|---|
+| [#26592](https://github.com/meshery/meshery/pull/26592) | Keep the dark-mode toggle's `aria-pressed` state synchronized. |
+| [#26401](https://github.com/meshery/meshery/pull/26401) | Link Playwright and mesheryctl end-to-end results from testing guides. |
+| [#26357](https://github.com/meshery/meshery/pull/26357) | Render synced permission keys in the Markdown reference. |
+| [#26349](https://github.com/meshery/meshery/pull/26349) | Show per-item fields in the validation API reference. |
+| [#26348](https://github.com/meshery/meshery/pull/26348) | Share section navigation and remove duplicate home-page links. |
+| [#26328](https://github.com/meshery/meshery/pull/26328) | Add a keyboard-accessible skip link to bypass repeated navigation. |
+| [#26325](https://github.com/meshery/meshery/pull/26325) | Keep the sidebar's `aria-expanded` state in sync. |
+| [#26320](https://github.com/meshery/meshery/pull/26320) | Announce documentation search results to screen-reader users. |
+| [#26308](https://github.com/meshery/meshery/pull/26308) | Identify the current sidebar page for screen readers. |
+| [#26286](https://github.com/meshery/meshery/pull/26286) | Show section boundaries in previous/next documentation navigation. |
+| [#26245](https://github.com/meshery/meshery/pull/26245) | Give connection-status selects unique IDs and accessible names. |
 
-<a href="https://github.com/syedryaaan/data_science">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=syedryaaan&repo=data_science&theme=tokyonight&hide_border=true" width="100%" alt="Data science project card"/>
-</a>
+</details>
 
-Data cleaning, exploratory analysis, statistical summaries, and visualization.
+<details>
+<summary><strong>OpenTelemetry</strong> · Concurrency and test reliability</summary>
 
-**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn.
+| Pull request | Contribution |
+|---|---|
+| [opentelemetry-collector-contrib #54108](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54108) | Add coverage for concurrent namespace watcher restarts and independent resource versions. |
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+</details>
 
-### 🧩 Web Development
+<details>
+<summary><strong>freeCodeCamp</strong> · Curriculum correctness</summary>
 
-<a href="https://github.com/syedryaaan/web-dev">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=syedryaaan&repo=web-dev&theme=tokyonight&hide_border=true" width="100%" alt="Web development project card"/>
-</a>
+| Pull request | Contribution |
+|---|---|
+| [#71859](https://github.com/freeCodeCamp/freeCodeCamp/pull/71859) | Handle `null`, `undefined`, and missing room values in the campus directory. |
 
-Web development projects using server-rendered pages and JavaScript.
+</details>
 
-**Technologies:** EJS, JavaScript, Web Development.
+<details>
+<summary><strong>Taskuary</strong> · Accessibility and documentation</summary>
 
-</td>
-<td width="50%" valign="top">
+| Pull request | Contribution |
+|---|---|
+| [#184](https://github.com/ldbumble/taskuary/pull/184) | Make the loose-verdict disclosure keyboard accessible. |
+| [#187](https://github.com/ldbumble/taskuary/pull/187) | Correct settings references in assistant and reports documentation. |
 
-### 🚀 Explore More
+</details>
 
-<a href="https://github.com/syedryaaan?tab=repositories">
-<img src="https://img.shields.io/badge/Explore-All%20Repositories-2563EB?style=for-the-badge&logo=github" alt="Explore repositories"/>
-</a>
+**[View all my pull requests →](https://github.com/syedryaaan?tab=pullrequests)**
 
-Explore my repositories for experiments, coursework, problem-solving practice, and projects in progress.
+### Current work
 
-</td>
-</tr>
-</table>
+I also work on open pull requests and review feedback across projects including Meshery, OpenTelemetry, and Headlamp. Their live status is available on my [GitHub pull request page](https://github.com/syedryaaan?tab=pullrequests).
 
-## Competitive Programming
+---
+
+## Technical toolkit
+
+| Area | Technologies |
+|---|---|
+| Languages | C++, Python, JavaScript, SQL |
+| Frontend | React, Vite, HTML5, CSS3, Tailwind CSS |
+| Backend | Node.js, Express.js, REST APIs |
+| Databases | MongoDB, Mongoose, MySQL |
+| Data & visualisation | Pandas, NumPy, Matplotlib, Seaborn |
+| Tools | Git, GitHub, VS Code, Figma |
 
 <div align="center">
 
-<a href="https://leetcode.com/u/SYEDRAYYAN_1122/">
-  <img src="https://img.shields.io/badge/LeetCode-SYEDRAYYAN__1122-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-</a>
+<img src="https://skillicons.dev/icons?i=cpp,python,javascript,react,nodejs,express,mongodb,mysql,html,css,tailwind,git,github,vscode&perline=7" alt="C++, Python, JavaScript, React, Node.js, Express, MongoDB, MySQL, HTML, CSS, Tailwind, Git, GitHub, VS Code"/>
 
+</div>
+
+## Problem solving
+
+I practise competitive programming to improve algorithmic thinking, data-structure selection, complexity analysis, and implementation under constraints.
+
+<div align="center">
+
+<a href="https://www.codechef.com/users/syed_ryaaan">
+  <img src="https://img.shields.io/badge/CodeChef-syed__ryaaan-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef profile"/>
+</a>
 <a href="https://codeforces.com/profile/syedryaaan">
-  <img src="https://img.shields.io/badge/Codeforces-syedryaaan-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
+  <img src="https://img.shields.io/badge/Codeforces-syedryaaan-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces profile"/>
+</a>
+<a href="https://leetcode.com/u/SYEDRAYYAN_1122/">
+  <img src="https://img.shields.io/badge/LeetCode-SYEDRAYYAN__1122-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile"/>
 </a>
 
 </div>
 
-I use competitive programming to strengthen my understanding of algorithms, data structures, complexity analysis, and implementation under constraints.
-
-## GitHub Analytics
+## Elsewhere on the web
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=syedryaaan&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&theme=tokyonight" alt="GitHub statistics"/>
-
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=syedryaaan&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Most used programming languages"/>
-
-<br/>
-
-<img height="175" src="https://streak-stats.demolab.com?user=syedryaaan&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=syedryaaan&theme=tokyo-night&hide_border=true&area=true" width="98%" alt="GitHub contribution activity graph"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=syedryaaan&theme=onedark&no-frame=true&no-bg=true&margin-w=8&row=1" width="98%" alt="GitHub profile trophies"/>
-
-</div>
-
-## Open Source Contributions
-
-I’m interested in contributing to projects where I can learn from maintainers, follow established engineering practices, and deliver useful improvements.
-
-Areas I enjoy working on:
-
-- Bug fixes and regression tests.
-- Accessibility and frontend improvements.
-- Documentation and developer experience.
-- Backend reliability and test coverage.
-
-Explore my contributions:
-
-<p align="center">
-  <a href="https://github.com/syedryaaan?tab=repositories">
-    <img src="https://img.shields.io/badge/My%20Repositories-Explore-2563EB?style=for-the-badge&logo=github"/>
-  </a>
-  <a href="https://github.com/syedryaaan?tab=pullrequests">
-    <img src="https://img.shields.io/badge/Pull%20Requests-View-164E63?style=for-the-badge&logo=github"/>
-  </a>
-</p>
-
-## Connect With Me
-
-<div align="center">
-
+<a href="https://www.syedrayyan.tech/">
+  <img src="https://img.shields.io/badge/Portfolio-syedrayyan.tech-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal portfolio"/>
+</a>
+<a href="https://www.linkedin.com/in/syed-ryaaan-5bb313384/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"/>
+</a>
 <a href="https://github.com/syedryaaan">
-<img src="https://img.shields.io/badge/GitHub-syedryaaan-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
 </a>
 
-<a href="https://leetcode.com/u/SYEDRAYYAN_1122/">
-<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-</a>
+</div>
 
-<a href="https://codeforces.com/profile/syedryaaan">
-<img src="https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
-</a>
+---
 
-<br/><br/>
+<div align="center">
 
-<i>Always learning. Always building. Always improving.</i>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:164E63,100:0F172A&height=110&section=footer" width="100%" alt=""/>
+*Building with curiosity. Contributing with care. Improving with every review.*
 
 </div>
