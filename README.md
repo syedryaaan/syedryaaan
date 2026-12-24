@@ -1,195 +1,290 @@
   <div align="center">
 
-# SYED RAYYAN
+<a href="https://github.com/syedryaaan">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,30:312E81,65:075985,100:06B6D4&height=240&section=header&text=SYED%20RAYYAN&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=SOFTWARE%20DEVELOPMENT%20%7C%20OPEN%20SOURCE%20%7C%20PROBLEM%20SOLVING&descAlignY=57&descSize=14" width="100%" alt="Syed Rayyan animated profile banner"/>
+</a>
 
-**Computer Science & Engineering · Software Development · Open Source**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=850&height=55&lines=Computer+Science+%26+Engineering+Student;Full-Stack+Developer+%7C+C%2B%2B+Problem+Solver;Open-Source+Contributor+%7C+Software+Builder;Building+MandiMitra+AI+%7C+Exploring+New+Ideas" alt="Typing introduction"/>
 
-I build practical software, solve engineering problems, and contribute to projects used by other developers.
+<p>
+<a href="https://www.syedrayyan.tech/">
+<img src="https://img.shields.io/badge/PORTFOLIO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+</a>
+<a href="https://www.linkedin.com/in/syed-ryaaan-5bb313384/">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/syedryaaan">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+</p>
 
-[Portfolio](https://www.syedrayyan.tech/) · [LinkedIn](https://www.linkedin.com/in/syed-ryaaan-5bb313384/) · [GitHub](https://github.com/syedryaaan) · [LeetCode](https://leetcode.com/u/SYEDRAYYAN_1122/) · [CodeChef](https://www.codechef.com/users/syed_ryaaan) · [Codeforces](https://codeforces.com/profile/syedryaaan)
+<p>
+<img src="https://komarev.com/ghpvc/?username=syedryaaan&style=flat-square&color=0891B2&label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/syedryaaan?style=flat-square&color=0891B2&label=FOLLOWERS&logo=github" alt="GitHub followers"/>
+</p>
 
 </div>
 
 ---
 
-## About
+## `01 / ABOUT ME`
 
-I'm a B.Tech Computer Science & Engineering student at **Mirai School of Technology**, interested in software engineering, backend systems, and problem solving.
+```yaml
+name: Syed Rayyan
+education: B.Tech - Computer Science & Engineering
+institution: Mirai School of Technology
 
-I enjoy working across the development cycle: understanding a problem, exploring an existing codebase, implementing a focused solution, writing regression tests, and incorporating review feedback.
+identity:
+  - Software Developer
+  - Full-Stack Developer
+  - Competitive Programmer
+  - Open-Source Contributor
 
-**Current engineering interests**
+focus:
+  - Data Structures & Algorithms
+  - Full-Stack Engineering
+  - Backend Development
+  - Accessibility Engineering
+  - AI-Powered Applications
 
-- Full-stack development and backend engineering.
-- Data structures, algorithms, and competitive programming.
-- Open-source contributions and collaborative software development.
-- Accessibility engineering and frontend quality.
-- AI-powered applications and practical automation.
+languages:
+  - C++
+  - Python
+  - JavaScript
+  - SQL
+```
 
-## Featured project
+I'm a Computer Science student passionate about building practical software, solving engineering problems, and contributing to real-world open-source projects.
+
+I enjoy exploring existing codebases, understanding complex problems, writing maintainable solutions, and strengthening software reliability through testing.
+
+**Currently building, learning, and contributing to software that solves meaningful problems.**
+
+---
+
+## `02 / FEATURED PROJECT`
 
 <div align="center">
 
-### [MandiMitra AI — Your Voice-Powered Mandi Companion](https://github.com/syedryaaan/mitra)
+<a href="https://github.com/syedryaaan/mitra">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:052E16,50:065F46,100:0F766E&height=110&section=header&text=MANDIMITRA%20AI&fontSize=34&fontColor=FFFFFF&animation=fadeIn" width="100%" alt="MandiMitra AI banner"/>
+</a>
 
-**Speak naturally. Understand clearly. Track every rupee.**
+### Your Voice-Powered Mandi Companion
 
-A multilingual application designed to help small and marginal farmers in India record and understand mandi crop sales through natural voice conversations in **Hindi, Telugu, and English**.
+**"Speak naturally. Understand clearly. Track every rupee."**
 
-[**Explore the source code →**](https://github.com/syedryaaan/mitra) · [**Open live application →**](https://mitra-weld.vercel.app/dashboard)
+A multilingual, voice-first application designed to help small and marginal farmers in India record and understand mandi transactions through natural conversations.
+
+<a href="https://mitra-weld.vercel.app/dashboard">
+<img src="https://img.shields.io/badge/LAUNCH%20LIVE%20APPLICATION-16A34A?style=for-the-badge&logo=vercel&logoColor=white" alt="Live application"/>
+</a>
+<a href="https://github.com/syedryaaan/mitra">
+<img src="https://img.shields.io/badge/EXPLORE%20SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/>
+</a>
 
 </div>
 
-### The problem
+### What makes MandiMitra different?
 
-Recording crop sales, deductions, and payments can be difficult when transaction interfaces rely heavily on typing and complex forms.
-
-MandiMitra explores a voice-first approach to make these records easier to create, understand, and manage.
-
-### What it does
-
-| Capability | Implementation |
+| Feature | Description |
 |---|---|
-| Multilingual experience | Hindi, Telugu, English and mixed-language input |
-| Voice transaction recording | Crop, quantity, selling price, deductions and payment details |
-| Voice interaction | Speech recognition and spoken confirmation |
-| Transaction management | Search, filtering, editing and printable receipts |
-| Financial dashboard | Sales, net earnings, deductions and pending payments |
-| Data persistence | Express APIs with MongoDB/Mongoose and local fallbacks |
-| Voice assistance | Multilingual parsing with optional AI extraction integrations |
+| Voice-first interaction | Record mandi transactions using natural speech. |
+| Multilingual support | Hindi, Telugu, and English. |
+| Smart transaction flow | Crop, quantity, selling price, deductions, and payment details. |
+| Speech feedback | Spoken transaction confirmation. |
+| Financial analytics | Sales, deductions, net earnings, and pending payments. |
+| Transaction history | Search, filter, edit, and print receipts. |
+| Resilient storage | MongoDB persistence with local fallback mechanisms. |
 
-### Architecture
+**Technology**
+
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,express,mongodb" alt="MandiMitra technology stack"/>
+
+Additional technologies: Mongoose, Web Speech API, React Router, Recharts, and multilingual NLP.
+
+### Application architecture
 
 ```mermaid
 flowchart TD
-    A["Farmer"] --> B["React + Vite Application"]
-    B --> C["Voice Recognition"]
-    C --> D["Voice Controller & Parser"]
-    D --> E["Transaction Workflow"]
-    B --> F["Express REST API"]
-    F --> G["Voice Extraction Service"]
-    G --> H["AI Integration / NLP Fallback"]
-    F --> I["MongoDB + Mongoose"]
-    F -.-> J["Local JSON Fallback"]
-    B -.-> K["Browser Local Storage"]
-    I --> L["Dashboard & Analytics"]
-    E --> F
+    A[Farmer] --> B[React Application]
+    B --> C[Voice Recognition]
+    C --> D[Multilingual Voice Controller]
+    D --> E[Transaction Processing]
+    B --> F[Express REST API]
+    F --> G[AI / NLP Services]
+    F --> H[MongoDB]
+    F -.-> I[Local JSON Fallback]
+    B -.-> J[Browser Storage]
+    H --> K[Analytics Dashboard]
 ```
-
-### Technology
-
-**Frontend:** React 18 · Vite · Tailwind CSS · React Router · Recharts
-
-**Backend:** Node.js · Express.js · Mongoose · MongoDB
-
-**Voice and language:** Web Speech API · Speech Recognition · Speech Synthesis · Multilingual NLP
-
-**AI integrations:** Optional Gemini and OpenAI integrations.
-
-The project also includes local fallback mechanisms for situations where configured services are unavailable.
 
 ---
 
-## Open-source contributions
+## `03 / OPEN SOURCE CONTRIBUTIONS`
 
-I contribute to established codebases by investigating issues, implementing focused fixes, adding regression tests, and incorporating maintainer feedback.
+<div align="center">
 
-My work includes accessibility, UI improvements, backend reliability, documentation, and test coverage.
+<img src="https://img.shields.io/badge/OPEN%20SOURCE-CONTRIBUTOR-06B6D4?style=for-the-badge&logo=github&logoColor=white" alt="Open-source contributor"/>
 
-### Meshery
+**Contributing through real issues, code reviews, accessibility improvements, and regression testing.**
 
-<text color="secondary" size="sm">Accessibility · Documentation · UI · Regression testing</text>
+</div>
 
-| Pull request | Engineering contribution |
+### <img src="https://raw.githubusercontent.com/meshery/meshery/master/docs/assets/images/logo.png" width="22" alt="Meshery"/> Meshery
+
+<sub>Accessibility · UI Engineering · Documentation · Testing</sub>
+
+| PR | Contribution |
 |---|---|
-| [#26592](https://github.com/meshery/meshery/pull/26592) | Synchronised the dark-mode toggle's `aria-pressed` state with the active theme. |
-| [#26325](https://github.com/meshery/meshery/pull/26325) | Kept the sidebar's `aria-expanded` state synchronized with its visibility. |
-| [#26320](https://github.com/meshery/meshery/pull/26320) | Added screen-reader announcements for documentation search results. |
-| [#26328](https://github.com/meshery/meshery/pull/26328) | Added a skip link for keyboard users to bypass repeated navigation. |
-| [#26245](https://github.com/meshery/meshery/pull/26245) | Added unique IDs and accessible names to connection-status controls. |
-| [#26401](https://github.com/meshery/meshery/pull/26401) | Connected Playwright and mesheryctl test results from testing guides. |
-| [#26357](https://github.com/meshery/meshery/pull/26357) | Improved rendering of synced permission keys in documentation. |
-| [#26349](https://github.com/meshery/meshery/pull/26349) | Improved per-item field documentation in the validation API reference. |
+| [#26592](https://github.com/meshery/meshery/pull/26592) | Synchronised dark-mode toggle accessibility state. |
+| [#26325](https://github.com/meshery/meshery/pull/26325) | Improved sidebar expanded-state accessibility. |
+| [#26320](https://github.com/meshery/meshery/pull/26320) | Screen-reader announcements for search results. |
+| [#26328](https://github.com/meshery/meshery/pull/26328) | Keyboard-accessible skip navigation. |
+| [#26245](https://github.com/meshery/meshery/pull/26245) | Unique IDs and accessible names for connection controls. |
+| [#26401](https://github.com/meshery/meshery/pull/26401) | Improved documentation testing-guide references. |
+| [#26357](https://github.com/meshery/meshery/pull/26357) | Improved permission-key documentation. |
+| [#26349](https://github.com/meshery/meshery/pull/26349) | Improved validation API field documentation. |
+| [#26348](https://github.com/meshery/meshery/pull/26348) | Improved shared section navigation. |
+| [#26308](https://github.com/meshery/meshery/pull/26308) | Current-page accessibility for screen readers. |
+| [#26286](https://github.com/meshery/meshery/pull/26286) | Improved previous/next section navigation. |
+
+<details>
+<summary><b>More open-source contributions</b></summary>
 
 ### OpenTelemetry Collector Contrib
 
-<text color="secondary" size="sm">Go · Concurrency · Automated testing</text>
+**[PR #54108](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54108)**
 
-**[PR #54108 — Test concurrent namespace watcher restarts](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54108)**
-
-Added test coverage for independent namespace watcher recovery when multiple watches expire, verifying that each restart uses its own resource version without changing the shared version.
+Added concurrent namespace watcher restart tests to verify independent resource-version handling during watcher recovery.
 
 ### freeCodeCamp
 
-<text color="secondary" size="sm">JavaScript · Curriculum correctness · Regression testing</text>
+**[PR #71859](https://github.com/freeCodeCamp/freeCodeCamp/pull/71859)**
 
-**[PR #71859 — Handle undefined rooms in campus directory](https://github.com/freeCodeCamp/freeCodeCamp/pull/71859)**
-
-Fixed handling of `null`, `undefined`, and missing room values and added regression coverage for these cases.
+Fixed campus-directory handling of null, undefined, and missing room values with regression coverage.
 
 ### Taskuary
 
-<text color="secondary" size="sm">Accessibility · Documentation</text>
+- [PR #184](https://github.com/ldbumble/taskuary/pull/184) — Keyboard accessibility improvement.
+- [PR #187](https://github.com/ldbumble/taskuary/pull/187) — Documentation corrections.
 
-- [PR #184](https://github.com/ldbumble/taskuary/pull/184) — Made a disclosure control keyboard accessible.
-- [PR #187](https://github.com/ldbumble/taskuary/pull/187) — Corrected settings references in the documentation.
+</details>
 
-<div align="center">
+### Currently in progress
 
-[**Explore all my pull requests →**](https://github.com/syedryaaan?tab=pullrequests)
-
-</div>
-
-## Selected repositories
-
-A few additional areas of my development work:
-
-| Repository | Focus |
-|---|---|
-| [weather](https://github.com/syedryaaan/weather) | JavaScript and API-based web development |
-| [data_science](https://github.com/syedryaaan/data_science) | Python and exploratory data analysis |
-| [web-dev](https://github.com/syedryaaan/web-dev) | Web development and EJS |
-| [dsa-cpp](https://github.com/syedryaaan/dsa-cpp) | C++ and algorithmic problem solving |
-
-[Browse all repositories →](https://github.com/syedryaaan?tab=repositories)
-
-## Technical toolkit
-
-| Category | Technologies |
-|---|---|
-| Languages | C++, Python, JavaScript, SQL |
-| Frontend | React, Vite, HTML5, CSS3, Tailwind CSS |
-| Backend | Node.js, Express.js, REST APIs |
-| Databases | MongoDB, Mongoose, MySQL |
-| Data analysis | Pandas, NumPy, Matplotlib, Seaborn |
-| Development tools | Git, GitHub, VS Code, Figma |
-
-## Competitive programming
-
-I practise competitive programming to strengthen algorithmic thinking, data-structure selection, time and space complexity analysis, and implementation under constraints.
+- [Meshery #26600](https://github.com/meshery/meshery/pull/26600) — Sidebar section-toggle accessibility.
+- [Meshery #26794](https://github.com/meshery/meshery/pull/26794) — Primary navigation landmark accessibility.
+- [Meshery #26795](https://github.com/meshery/meshery/pull/26795) — Sidebar navigation and search landmarks.
+- [OpenTelemetry Collector #16573](https://github.com/open-telemetry/opentelemetry-collector/pull/16573) — gRPC client certificate rotation.
 
 <div align="center">
 
-[**LeetCode**](https://leetcode.com/u/SYEDRAYYAN_1122/) &nbsp; · &nbsp;
-[**CodeChef**](https://www.codechef.com/users/syed_ryaaan) &nbsp; · &nbsp;
-[**Codeforces**](https://codeforces.com/profile/syedryaaan)
-
-</div>
-
-## Connect
-
-<div align="center">
-
-**Let's build something meaningful.**
-
-[Portfolio](https://www.syedrayyan.tech/) · [LinkedIn](https://www.linkedin.com/in/syed-ryaaan-5bb313384/) · [GitHub](https://github.com/syedryaaan)
+<a href="https://github.com/syedryaaan?tab=pullrequests">
+<img src="https://img.shields.io/badge/EXPLORE%20ALL%20PULL%20REQUESTS-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="All pull requests"/>
+</a>
 
 </div>
 
 ---
 
+## `04 / TECHNOLOGY ARSENAL`
+
 <div align="center">
 
-*Build with curiosity. Contribute with care. Improve with every review.*
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=cpp,python,javascript,html,css,sql" alt="Programming languages"/>
+
+### Frontend & Backend
+
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,express" alt="Frontend and backend technologies"/>
+
+### Databases & Tools
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode,figma" alt="Databases and developer tools"/>
+
+### Data Science
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib"/>
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn"/>
+
+</div>
+
+---
+
+## `05 / COMPETITIVE PROGRAMMING`
+
+<div align="center">
+
+<a href="https://leetcode.com/u/SYEDRAYYAN_1122/">
+<img src="https://img.shields.io/badge/LEETCODE-SYEDRAYYAN__1122-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+</a>
+
+<a href="https://www.codechef.com/users/syed_ryaaan">
+<img src="https://img.shields.io/badge/CODECHEF-syed__ryaaan-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
+</a>
+
+<a href="https://codeforces.com/profile/syedryaaan">
+<img src="https://img.shields.io/badge/CODEFORCES-syedryaaan-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
+</a>
+
+</div>
+
+I practise competitive programming to strengthen algorithmic thinking, data structures, complexity analysis, and problem-solving under constraints.
+
+---
+
+## `06 / GITHUB ANALYTICS`
+
+<div align="center">
+
+<img width="49%" height="180" src="https://github-readme-stats.vercel.app/api?username=syedryaaan&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=22D3EE&icon_color=38BDF8" alt="GitHub statistics"/>
+
+<img width="49%" height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=syedryaaan&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=22D3EE" alt="Top languages"/>
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=syedryaaan&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=38BDF8" alt="GitHub streak statistics"/>
+
+<br/>
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=syedryaaan&bg_color=0D1117&color=22D3EE&line=38BDF8&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution graph"/>
+
+<br/>
+
+<img width="98%" src="https://github-profile-trophy.vercel.app/?username=syedryaaan&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub achievements"/>
+
+</div>
+
+---
+
+## `07 / CONNECT WITH ME`
+
+<div align="center">
+
+<a href="https://www.syedrayyan.tech/">
+<img src="https://img.shields.io/badge/WEBSITE-Visit%20Portfolio-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/>
+</a>
+
+<a href="https://www.linkedin.com/in/syed-ryaaan-5bb313384/">
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="https://github.com/syedryaaan">
+<img src="https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+<br/><br/>
+
+**Thanks for visiting my profile!**
+
+*Building with curiosity. Contributing with care. Improving with every review.*
+
+<a href="https://github.com/syedryaaan">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,30:312E81,65:075985,100:06B6D4&height=130&section=footer" width="100%" alt="Animated footer"/>
+</a>
 
 </div>
